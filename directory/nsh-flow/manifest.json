@@ -1,0 +1,10 @@
+{
+  "id": "nsh-flow",
+  "name": "nsh-flow",
+  "author": "brilliantnz",
+  "description": "An nshm: install with nsh add nsh-flow. A flow/graph canvas for Native Shell apps in Rust and TSX: nodes, edges, handles, pan/zoom, selection, minimap, backgrounds, toolbars and fit-view, with one Rust implementation and a pure viewport/edge-path core.",
+  "category": "component",
+  "source": "https://github.com/brilliantnz/nsh-flow",
+  "website": null,
+  "publishedAt": "2026-12-13T00:00:00Z"
+}
