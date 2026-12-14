@@ -1,0 +1,18 @@
+{
+  "id": "cadence",
+  "name": "Cadence",
+  "author": "KrabsWong",
+  "description": "A compact macOS desktop app for scheduling personal workflows in plain language. Describe routines in a sentence, review a structured plan powered by your local OpenCode setup, and read clean tables or reports on schedule.",
+  "category": "work",
+  "platforms": [
+    "macOS"
+  ],
+  "website": null,
+  "source": "https://github.com/KrabsWong/cadence",
+  "publishedAt": "2026-12-14T00:00:00Z",
+  "previews": [
+    "preview0.png",
+    "preview1.png",
+    "preview2.png"
+  ]
+}
