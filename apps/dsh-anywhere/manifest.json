@@ -1,0 +1,20 @@
+{
+  "id": "dsh-anywhere",
+  "name": "DSH Anywhere",
+  "author": "Jingtao Wang",
+  "description": "The mobile app for DeepSeek Harness. Run agents on your Mac or Windows computer from iPhone or Android—delegate parallel work to Dodo, inspect live context, goals, subagents and background jobs, view inline charts, use voice input and manage DSH settings. E2E encrypted, MIT.",
+  "category": "dev",
+  "platforms": [
+    "iOS",
+    "Android"
+  ],
+  "website": "https://dsh-anywhere.jingtao.io",
+  "source": "https://github.com/jt-wang/dsh-anywhere",
+  "publishedAt": "2026-12-17T00:00:00Z",
+  "previews": [
+    "preview0.png",
+    "preview1.png",
+    "preview2.png",
+    "preview3.png"
+  ]
+}
