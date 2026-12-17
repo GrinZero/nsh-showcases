@@ -1,0 +1,22 @@
+{
+  "id": "boop",
+  "name": "Boop",
+  "author": "Jingtao Wang",
+  "description": "Open-source personal AI assistant on your Mac or server across iOS, Android, macOS and Web. Beyond chat, Boop builds interactive native UIs on the fly—from maps and charts to budget splitters—as signed .nshpkg modules, with explicit approvals, memory, goals and MCP.",
+  "category": "work",
+  "platforms": [
+    "iOS",
+    "Android",
+    "macOS",
+    "Web"
+  ],
+  "website": "https://boop.jingtao.io",
+  "source": "https://github.com/jt-wang/boop",
+  "publishedAt": "2026-12-17T00:00:00Z",
+  "previews": [
+    "preview0.png",
+    "preview1.png",
+    "preview2.png",
+    "preview3.png"
+  ]
+}
