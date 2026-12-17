@@ -1,0 +1,17 @@
+{
+  "id": "comonad",
+  "name": "Comonad",
+  "author": "hisea",
+  "description": "A reading-first code browser for the age of AI coding agents. Review what an agent changed, read Markdown plans and Obsidian vaults, annotate code without touching the files, and send the feedback back to the agent over MCP.",
+  "category": "dev",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "website": "https://comonad.app/",
+  "source": "https://github.com/hisea/comonad",
+  "publishedAt": "2026-12-14T17:03:21Z",
+  "previews": [
+    "preview0.png"
+  ]
+}
