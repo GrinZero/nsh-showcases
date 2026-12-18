@@ -1,0 +1,19 @@
+{
+  "id": "herdr-anywhere",
+  "name": "Herdr Anywhere",
+  "author": "Jingtao Wang",
+  "description": "Use Herdr, the terminal multiplexer for coding agents, from iPhone or Android. Follow agents in a native chat view or live terminal, answer prompts from the list, track progress, and start agents in any folder across macOS, Linux, Windows and SSH—end-to-end encrypted, MIT.",
+  "category": "dev",
+  "platforms": [
+    "iOS",
+    "Android"
+  ],
+  "website": "https://herdr-anywhere.jingtao.io",
+  "source": "https://github.com/jt-wang/herdr-anywhere",
+  "publishedAt": "2026-12-17T00:00:00Z",
+  "previews": [
+    "preview0.png",
+    "preview1.png",
+    "preview2.png"
+  ]
+}
