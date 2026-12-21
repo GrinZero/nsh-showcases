@@ -1,0 +1,15 @@
+{
+  "id": "nsh-calendar",
+  "name": "nsh-calendar",
+  "author": "GrinZero",
+  "description": "Cross-platform system calendar nshm for Native Shell apps in Rust and TSX: EventKit on iOS and macOS, CalendarContract on Android, plus a scriptable fake backend for tests.",
+  "category": "library",
+  "platforms": [
+    "iOS",
+    "Android",
+    "macOS"
+  ],
+  "source": "https://github.com/GrinZero/nsh-calendar",
+  "website": "https://crates.io/crates/nsh-calendar",
+  "publishedAt": "2026-12-20T00:00:00Z"
+}
