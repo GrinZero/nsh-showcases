@@ -1,0 +1,23 @@
+{
+  "id": "super-looi",
+  "name": "Super-LOOI",
+  "author": "GrinZero",
+  "description": "An open-source desk companion and personal AI agent built with Native Shell for iOS and Android. Features expressive eyes, Hey LOOI live voice, an embedded Debian Linux workspace, Bluetooth LOOI dock control, smart home integration, and modular plugins.",
+  "category": "work",
+  "platforms": [
+    "iOS",
+    "Android"
+  ],
+  "website": null,
+  "source": "https://github.com/GrinZero/super-looi",
+  "building": true,
+  "publishedAt": "2026-12-22T00:00:00Z",
+  "previews": [
+    "preview0.png",
+    "preview1.png",
+    "preview2.png",
+    "preview3.png",
+    "preview4.png",
+    "preview5.png"
+  ]
+}
