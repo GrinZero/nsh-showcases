@@ -1,34 +1,23 @@
 # Super-LOOI
 
-Super-LOOI turns an iOS or Android phone into a desk companion and personal AI agent built with Native Shell (NSH), TSX, and Rust. It stays dark on your desk with animated eyes, wakes to "Hey LOOI," and opens into a workspace for tasks, voice, Linux execution, smart home devices, Bluetooth dock control, and plugins.
+Super-LOOI turns any spare iOS or Android phone into an open-source desk robot and personal AI agent built with Native Shell (NSH), TSX, and Rust. Bring your own models with no vendor cloud lock-in, use it standalone on your desk, or snap it onto a Bluetooth LOOI dock to give your agent a physical body.
 
-![Super-LOOI companion screen with animated eyes and a live thinking task pill](preview0.png)
+## A desk companion that builds its own native UI
 
-## Companion face and live tasks
+Stay in a calm OLED dark companion view with 72 animated expressions, local "Hey LOOI" wake-word detection, and in-app switching across Doubao Duplex V3, MOSS-Live, OpenAI Realtime, and Cascaded Local Voice. While answering by voice or text, an on-device Intelligent UI engine compiles and renders live native metrics, charts, and interactive controls right beside the companion's eyes.
 
-The companion screen includes 72 expressions for idle, listening, thinking, speaking, emotion, and dock states. Blinks, gaze, and subtle motion react to active work, and a status pill tracks running tasks on the face view.
+![Super-LOOI companion eyes alongside an on-device Intelligent UI panel showing desk power, room temperature, and room load bars](preview0.png)
 
-From the face view, open the light or dark management space organized into Models, Home, Dock, Tasks, Auto, and Plugins. Run history, checklists, traces, receipts, and model usage stay on device.
+## Wired into your home, workspace, and robot dock
 
-## Embedded Debian Linux workspace
+Super-LOOI acts on real tools instead of stopping at chat. Connect Xiaomi Home or Home Assistant to control rooms and environmental sensors directly, run scripts inside an embedded Debian Linux workspace on the phone, bridge to desktop tools like Orca, Feishu, Calendar, Mail, and Codex via optional plugins, or drive a Bluetooth LOOI dock to turn toward speakers, tilt its head, and adjust fill light.
 
-A sandboxed Debian 13 environment (PRoot on Android, iSH on iOS) runs inside the app with Python 3, pip, venv, jq, and standard command-line utilities preinstalled. Tasks and shell execution share a persistent workspace so the agent can inspect files, run scripts, and save command receipts.
+![Super-LOOI dark-mode smart home dashboard showing Living Room sensors, air conditioner, ceiling light, and air purifier controls](preview1.png)
 
-![Task history and embedded Debian GNU/Linux 13 shell receipt with Python 3.13.5](preview1.png)
+## Embodied stage modes for the real table
 
-## Live voice and models
+Optional stage plugins turn the same companion into dedicated physical-world experiences. In AI Werewolf Judge mode, Super-LOOI becomes a tabletop spatial director: it maps seats with a 360-degree scan, turns toward each player to deal roles, hides private cards behind an on-device shield or phone companion, and tallies votes live.
 
-Local "Hey LOOI" wake-word detection runs while the app is open in the foreground. Switch between Doubao Duplex V3, MOSS-Live, OpenAI Realtime, and Cascaded Local Voice directly in settings. Credentials are stored in iOS Keychain or Android Keystore.
-
-A clean install connects to any compatible API endpoint. Optional provider plugins add OpenAI / ChatGPT, Kimi, MiniMax, Xiaomi MiMo, and Zhipu / Z.AI, with separate main, subagent, and small model slots and fallback rules.
-
-## Plugins, bridges, and hardware
-
-Optional plugins keep the core runtime small. The catalog covers vision tracking, developer tools, messaging and calendar connectors, model providers, and stage modes such as Vision Person Tracker, Codex, Feishu Connector, GitLab Connector, Orca Desktop Bridge, and AI Werewolf Judge.
-
-![Plugin catalog showing Vision Person Tracker, Codex, Feishu Connector, and GitLab Connector](preview2.png)
-
-- **Smart home**: Group Xiaomi Home or Home Assistant devices by room with resizable tiles and camera status, or try the offline demo.
-- **LOOI Bluetooth dock**: Control steering, head tilt, and fill light from the Dock panel or by voice; simulation mode works without a dock.
+![Super-LOOI AI Werewolf Judge setup lobby with 9-seat tabletop map, 360-degree scan, and board presets](preview2.png)
 
 Super-LOOI is licensed under GPL-3.0-only. Source code: [GitHub](https://github.com/GrinZero/super-looi).
